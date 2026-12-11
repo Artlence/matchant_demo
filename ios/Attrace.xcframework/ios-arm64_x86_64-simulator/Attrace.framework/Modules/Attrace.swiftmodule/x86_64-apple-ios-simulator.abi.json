@@ -1,0 +1,2152 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "Attrace",
+    "printedName": "Attrace",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "Attrace",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AttraceSDK",
+        "printedName": "AttraceSDK",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AttraceSDK",
+                "printedName": "Attrace.AttraceSDK",
+                "usr": "s:7Attrace0A3SDKC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace0A3SDKC6sharedACvpZ",
+            "mangledName": "$s7Attrace0A3SDKC6sharedACvpZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "Custom",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AttraceSDK",
+                    "printedName": "Attrace.AttraceSDK",
+                    "usr": "s:7Attrace0A3SDKC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace0A3SDKC6sharedACvgZ",
+                "mangledName": "$s7Attrace0A3SDKC6sharedACvgZ",
+                "moduleName": "Attrace",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(merchantKey:enableClipboard:baseURL:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC10initialize11merchantKey15enableClipboard7baseURLySS_Sb10Foundation0I0VSgtF",
+            "mangledName": "$s7Attrace0A3SDKC10initialize11merchantKey15enableClipboard7baseURLySS_Sb10Foundation0I0VSgtF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(merchantKey:deepLinkScheme:deepLinkHost:enableClipboard:baseURL:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC10initialize11merchantKey14deepLinkScheme0fG4Host15enableClipboard7baseURLySS_S2SSb10Foundation0M0VSgtF",
+            "mangledName": "$s7Attrace0A3SDKC10initialize11merchantKey14deepLinkScheme0fG4Host15enableClipboard7baseURLySS_S2SSb10Foundation0M0VSgtF",
+            "moduleName": "Attrace",
+            "deprecated": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "Available",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(merchantKey:enableClipboard:baseURL:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC10initialize11merchantKey15enableClipboard7baseURLySS_Sb10Foundation0I0VSgtFZ",
+            "mangledName": "$s7Attrace0A3SDKC10initialize11merchantKey15enableClipboard7baseURLySS_Sb10Foundation0I0VSgtFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(merchantKey:deepLinkScheme:deepLinkHost:enableClipboard:baseURL:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC10initialize11merchantKey14deepLinkScheme0fG4Host15enableClipboard7baseURLySS_S2SSb10Foundation0M0VSgtFZ",
+            "mangledName": "$s7Attrace0A3SDKC10initialize11merchantKey14deepLinkScheme0fG4Host15enableClipboard7baseURLySS_S2SSb10Foundation0M0VSgtFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "deprecated": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "Available"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getResult",
+            "printedName": "getResult()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Attrace.AttributionResult?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AttributionResult",
+                    "printedName": "Attrace.AttributionResult",
+                    "usr": "s:7Attrace17AttributionResultV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC9getResultAA011AttributionD0VSgyYaF",
+            "mangledName": "$s7Attrace0A3SDKC9getResultAA011AttributionD0VSgyYaF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getResult",
+            "printedName": "getResult(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Attrace.AttributionResult?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Attrace.AttributionResult?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AttributionResult",
+                        "printedName": "Attrace.AttributionResult",
+                        "usr": "s:7Attrace17AttributionResultV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC9getResult10completionyyAA011AttributionD0VSgc_tF",
+            "mangledName": "$s7Attrace0A3SDKC9getResult10completionyyAA011AttributionD0VSgc_tF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getResult",
+            "printedName": "getResult()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Attrace.AttributionResult?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AttributionResult",
+                    "printedName": "Attrace.AttributionResult",
+                    "usr": "s:7Attrace17AttributionResultV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC9getResultAA011AttributionD0VSgyYaFZ",
+            "mangledName": "$s7Attrace0A3SDKC9getResultAA011AttributionD0VSgyYaFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getResult",
+            "printedName": "getResult(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Attrace.AttributionResult?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Attrace.AttributionResult?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AttributionResult",
+                        "printedName": "Attrace.AttributionResult",
+                        "usr": "s:7Attrace17AttributionResultV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC9getResult10completionyyAA011AttributionD0VSgc_tFZ",
+            "mangledName": "$s7Attrace0A3SDKC9getResult10completionyyAA011AttributionD0VSgc_tFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handleUri",
+            "printedName": "handleUri(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Attrace.AttributionResult?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AttributionResult",
+                    "printedName": "Attrace.AttributionResult",
+                    "usr": "s:7Attrace17AttributionResultV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC9handleUriyAA17AttributionResultVSg10Foundation3URLVF",
+            "mangledName": "$s7Attrace0A3SDKC9handleUriyAA17AttributionResultVSg10Foundation3URLVF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handleUri",
+            "printedName": "handleUri(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Attrace.AttributionResult?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AttributionResult",
+                    "printedName": "Attrace.AttributionResult",
+                    "usr": "s:7Attrace17AttributionResultV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC9handleUriyAA17AttributionResultVSg10Foundation3URLVFZ",
+            "mangledName": "$s7Attrace0A3SDKC9handleUriyAA17AttributionResultVSg10Foundation3URLVFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCanvasFingerprint",
+            "printedName": "getCanvasFingerprint()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC20getCanvasFingerprintSSyYaF",
+            "mangledName": "$s7Attrace0A3SDKC20getCanvasFingerprintSSyYaF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCanvasFingerprint",
+            "printedName": "getCanvasFingerprint(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC20getCanvasFingerprint10completionyySSc_tF",
+            "mangledName": "$s7Attrace0A3SDKC20getCanvasFingerprint10completionyySSc_tF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCanvasFingerprint",
+            "printedName": "getCanvasFingerprint()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC20getCanvasFingerprintSSyYaFZ",
+            "mangledName": "$s7Attrace0A3SDKC20getCanvasFingerprintSSyYaFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCanvasFingerprint",
+            "printedName": "getCanvasFingerprint(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC20getCanvasFingerprint10completionyySSc_tFZ",
+            "mangledName": "$s7Attrace0A3SDKC20getCanvasFingerprint10completionyySSc_tFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7Attrace0A3SDKC",
+        "mangledName": "$s7Attrace0A3SDKC",
+        "moduleName": "Attrace",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "Custom",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AttributionResult",
+        "printedName": "AttributionResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "trackingCode",
+            "printedName": "trackingCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV12trackingCodeSSSgvp",
+            "mangledName": "$s7Attrace17AttributionResultV12trackingCodeSSSgvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV12trackingCodeSSSgvg",
+                "mangledName": "$s7Attrace17AttributionResultV12trackingCodeSSSgvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "attributionStatus",
+            "printedName": "attributionStatus",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV17attributionStatusSSvp",
+            "mangledName": "$s7Attrace17AttributionResultV17attributionStatusSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV17attributionStatusSSvg",
+                "mangledName": "$s7Attrace17AttributionResultV17attributionStatusSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV6reasonSSvp",
+            "mangledName": "$s7Attrace17AttributionResultV6reasonSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV6reasonSSvg",
+                "mangledName": "$s7Attrace17AttributionResultV6reasonSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "confidence",
+            "printedName": "confidence",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV10confidenceSivp",
+            "mangledName": "$s7Attrace17AttributionResultV10confidenceSivp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV10confidenceSivg",
+                "mangledName": "$s7Attrace17AttributionResultV10confidenceSivg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isDeepLink",
+            "printedName": "isDeepLink",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV10isDeepLinkSbvp",
+            "mangledName": "$s7Attrace17AttributionResultV10isDeepLinkSbvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV10isDeepLinkSbvg",
+                "mangledName": "$s7Attrace17AttributionResultV10isDeepLinkSbvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "clickId",
+            "printedName": "clickId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV7clickIdSSSgvp",
+            "mangledName": "$s7Attrace17AttributionResultV7clickIdSSSgvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV7clickIdSSSgvg",
+                "mangledName": "$s7Attrace17AttributionResultV7clickIdSSSgvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isAttributed",
+            "printedName": "isAttributed",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace17AttributionResultV12isAttributedSbvp",
+            "mangledName": "$s7Attrace17AttributionResultV12isAttributedSbvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace17AttributionResultV12isAttributedSbvg",
+                "mangledName": "$s7Attrace17AttributionResultV12isAttributedSbvg",
+                "moduleName": "Attrace",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(trackingCode:attributionStatus:reason:confidence:isDeepLink:clickId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AttributionResult",
+                "printedName": "Attrace.AttributionResult",
+                "usr": "s:7Attrace17AttributionResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Attrace17AttributionResultV12trackingCode17attributionStatus6reason10confidence10isDeepLink7clickIdACSSSg_S2SSiSbAJtcfc",
+            "mangledName": "$s7Attrace17AttributionResultV12trackingCode17attributionStatus6reason10confidence10isDeepLink7clickIdACSSSg_S2SSiSbAJtcfc",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AttributionResult",
+                "printedName": "Attrace.AttributionResult",
+                "usr": "s:7Attrace17AttributionResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AttributionResult",
+                "printedName": "Attrace.AttributionResult",
+                "usr": "s:7Attrace17AttributionResultV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace17AttributionResultV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7Attrace17AttributionResultV2eeoiySbAC_ACtFZ",
+            "moduleName": "Attrace",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7Attrace17AttributionResultV",
+        "mangledName": "$s7Attrace17AttributionResultV",
+        "moduleName": "Attrace",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeviceHints",
+        "printedName": "DeviceHints",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "platform",
+            "printedName": "platform",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV8platformSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV8platformSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV8platformSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV8platformSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "screenWidth",
+            "printedName": "screenWidth",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV11screenWidthSivp",
+            "mangledName": "$s7Attrace11DeviceHintsV11screenWidthSivp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV11screenWidthSivg",
+                "mangledName": "$s7Attrace11DeviceHintsV11screenWidthSivg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "screenHeight",
+            "printedName": "screenHeight",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV12screenHeightSivp",
+            "mangledName": "$s7Attrace11DeviceHintsV12screenHeightSivp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV12screenHeightSivg",
+                "mangledName": "$s7Attrace11DeviceHintsV12screenHeightSivg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "devicePixelRatio",
+            "printedName": "devicePixelRatio",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV16devicePixelRatioSdvp",
+            "mangledName": "$s7Attrace11DeviceHintsV16devicePixelRatioSdvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV16devicePixelRatioSdvg",
+                "mangledName": "$s7Attrace11DeviceHintsV16devicePixelRatioSdvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "timezone",
+            "printedName": "timezone",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV8timezoneSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV8timezoneSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV8timezoneSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV8timezoneSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "language",
+            "printedName": "language",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV8languageSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV8languageSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV8languageSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV8languageSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "languages",
+            "printedName": "languages",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV9languagesSaySSGvp",
+            "mangledName": "$s7Attrace11DeviceHintsV9languagesSaySSGvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV9languagesSaySSGvg",
+                "mangledName": "$s7Attrace11DeviceHintsV9languagesSaySSGvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "touchPoints",
+            "printedName": "touchPoints",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV11touchPointsSivp",
+            "mangledName": "$s7Attrace11DeviceHintsV11touchPointsSivp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV11touchPointsSivg",
+                "mangledName": "$s7Attrace11DeviceHintsV11touchPointsSivg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hardwareConcurrency",
+            "printedName": "hardwareConcurrency",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV19hardwareConcurrencySivp",
+            "mangledName": "$s7Attrace11DeviceHintsV19hardwareConcurrencySivp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV19hardwareConcurrencySivg",
+                "mangledName": "$s7Attrace11DeviceHintsV19hardwareConcurrencySivg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "webglRenderer",
+            "printedName": "webglRenderer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV13webglRendererSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV13webglRendererSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV13webglRendererSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV13webglRendererSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "webglVendor",
+            "printedName": "webglVendor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV11webglVendorSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV11webglVendorSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV11webglVendorSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV11webglVendorSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "canvasFingerprint",
+            "printedName": "canvasFingerprint",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV17canvasFingerprintSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV17canvasFingerprintSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV17canvasFingerprintSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV17canvasFingerprintSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "applicationId",
+            "printedName": "applicationId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Attrace11DeviceHintsV13applicationIdSSvp",
+            "mangledName": "$s7Attrace11DeviceHintsV13applicationIdSSvp",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Attrace11DeviceHintsV13applicationIdSSvg",
+                "mangledName": "$s7Attrace11DeviceHintsV13applicationIdSSvg",
+                "moduleName": "Attrace",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(platform:screenWidth:screenHeight:devicePixelRatio:timezone:language:languages:touchPoints:hardwareConcurrency:webglRenderer:webglVendor:canvasFingerprint:applicationId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DeviceHints",
+                "printedName": "Attrace.DeviceHints",
+                "usr": "s:7Attrace11DeviceHintsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Attrace11DeviceHintsV8platform11screenWidth0E6Height16devicePixelRatio8timezone8language9languages11touchPoints19hardwareConcurrency13webglRenderer0R6Vendor17canvasFingerprint13applicationIdACSS_S2iSdS2SSaySSGS2iS4Stcfc",
+            "mangledName": "$s7Attrace11DeviceHintsV8platform11screenWidth0E6Height16devicePixelRatio8timezone8language9languages11touchPoints19hardwareConcurrency13webglRenderer0R6Vendor17canvasFingerprint13applicationIdACSS_S2iSdS2SSaySSGS2iS4Stcfc",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace11DeviceHintsV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s7Attrace11DeviceHintsV6encode2toys7Encoder_p_tKF",
+            "moduleName": "Attrace",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7Attrace11DeviceHintsV",
+        "mangledName": "$s7Attrace11DeviceHintsV",
+        "moduleName": "Attrace",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Attrace"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "StringLiteral",
+      "offset": 741,
+      "length": 9,
+      "value": "\"attrace\""
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "StringLiteral",
+      "offset": 789,
+      "length": 6,
+      "value": "\"open\""
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "IntegerLiteral",
+      "offset": 836,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "StringLiteral",
+      "offset": 932,
+      "length": 26,
+      "value": "\"mmp_attribution_resolved\""
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "StringLiteral",
+      "offset": 990,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1027,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "StringLiteral",
+      "offset": 1157,
+      "length": 40,
+      "value": "\"https:\/\/attrace-cb.dev.interparsa.link\""
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1294,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1335,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1778,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2997,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3318,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3823,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/AttributionClient.swift",
+      "kind": "StringLiteral",
+      "offset": 253,
+      "length": 5,
+      "value": "\"app\""
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/CanvasFingerprint.swift",
+      "kind": "BooleanLiteral",
+      "offset": 776,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.1 effective-5.10 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Attrace
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
+import CryptoKit
+import Foundation
+import Swift
+import UIKit
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class AttraceSDK {
+  @_Concurrency.MainActor public static let shared: Attrace.AttraceSDK
+  @_Concurrency.MainActor final public func initialize(merchantKey: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
+  @available(*, deprecated, message: "Deep link scheme/host are fixed to attrace://open. Use initialize(merchantKey:enableClipboard:baseURL:).")
+  @_Concurrency.MainActor final public func initialize(merchantKey: Swift.String, deepLinkScheme: Swift.String, deepLinkHost: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
+  @_Concurrency.MainActor public static func initialize(merchantKey: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
+  @available(*, deprecated, message: "Deep link scheme/host are fixed to attrace://open. Use initialize(merchantKey:enableClipboard:baseURL:).")
+  @_Concurrency.MainActor public static func initialize(merchantKey: Swift.String, deepLinkScheme: Swift.String, deepLinkHost: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
+  @_Concurrency.MainActor final public func getResult() async -> Attrace.AttributionResult?
+  @_Concurrency.MainActor final public func getResult(completion: @escaping (Attrace.AttributionResult?) -> Swift.Void)
+  @_Concurrency.MainActor public static func getResult() async -> Attrace.AttributionResult?
+  @_Concurrency.MainActor public static func getResult(completion: @escaping (Attrace.AttributionResult?) -> Swift.Void)
+  @discardableResult
+  @_Concurrency.MainActor final public func handleUri(_ url: Foundation.URL) -> Attrace.AttributionResult?
+  @discardableResult
+  @_Concurrency.MainActor public static func handleUri(_ url: Foundation.URL) -> Attrace.AttributionResult?
+  @_Concurrency.MainActor final public func getCanvasFingerprint() async -> Swift.String
+  @_Concurrency.MainActor final public func getCanvasFingerprint(completion: @escaping (Swift.String) -> Swift.Void)
+  @_Concurrency.MainActor public static func getCanvasFingerprint() async -> Swift.String
+  @_Concurrency.MainActor public static func getCanvasFingerprint(completion: @escaping (Swift.String) -> Swift.Void)
+  @objc deinit
+}
+public typealias MmpAttribution = Attrace.AttraceSDK
+public struct AttributionResult : Swift.Equatable, Swift.Sendable {
+  public let trackingCode: Swift.String?
+  public let attributionStatus: Swift.String
+  public let reason: Swift.String
+  public let confidence: Swift.Int
+  public let isDeepLink: Swift.Bool
+  public let clickId: Swift.String?
+  public var isAttributed: Swift.Bool {
+    get
+  }
+  public init(trackingCode: Swift.String?, attributionStatus: Swift.String, reason: Swift.String, confidence: Swift.Int, isDeepLink: Swift.Bool, clickId: Swift.String? = nil)
+  public static func == (a: Attrace.AttributionResult, b: Attrace.AttributionResult) -> Swift.Bool
+}
+public struct DeviceHints : Swift.Encodable, Swift.Sendable {
+  public let platform: Swift.String
+  public let screenWidth: Swift.Int
+  public let screenHeight: Swift.Int
+  public let devicePixelRatio: Swift.Double
+  public let timezone: Swift.String
+  public let language: Swift.String
+  public let languages: [Swift.String]
+  public let touchPoints: Swift.Int
+  public let hardwareConcurrency: Swift.Int
+  public let webglRenderer: Swift.String
+  public let webglVendor: Swift.String
+  public let canvasFingerprint: Swift.String
+  public let applicationId: Swift.String
+  public init(platform: Swift.String, screenWidth: Swift.Int, screenHeight: Swift.Int, devicePixelRatio: Swift.Double, timezone: Swift.String, language: Swift.String, languages: [Swift.String], touchPoints: Swift.Int, hardwareConcurrency: Swift.Int, webglRenderer: Swift.String, webglVendor: Swift.String, canvasFingerprint: Swift.String, applicationId: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension Attrace.AttraceSDK : Swift.Sendable {}
