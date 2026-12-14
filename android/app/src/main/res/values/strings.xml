@@ -1,0 +1,9 @@
+<resources>
+    <string name="launch_success">App 已成功開啟</string>
+    <string name="attribution_unconfigured">尚未設定 Attrace Merchant Key</string>
+    <string name="attribution_pending">正在取得歸因結果…</string>
+    <string name="attribution_unavailable">尚未收到歸因結果</string>
+    <string name="tracking_code">Tracking code</string>
+    <string name="attribution_deep_link">來源：Deep Link</string>
+    <string name="attribution_resolve">來源：Resolve（首次安裝歸因）</string>
+</resources>

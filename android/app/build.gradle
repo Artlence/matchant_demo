@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' version '9.1.1' }
+
+android {
+    namespace = 'com.attrace.demo'
+    compileSdk = 36
+
+    buildFeatures {
+        buildConfig = true
+    }
+    defaultConfig {
+        applicationId = 'com.attrace.demo'
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 3
+        versionName = '1.2'
+    }
+}
+
+dependencies {
+    implementation files('libs/attrace-android-sdk-1.0.2.aar')
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+    implementation 'androidx.browser:browser:1.8.0'
+}
