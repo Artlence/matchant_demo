@@ -164,9 +164,9 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-                ATTRACE_MERCHANT_KEY = oodsgfbth37dga;
-				CODE_SIGN_STYLE = Automatic;
+				ATTRACE_MERCHANT_KEY = oodsgfbth37dga;
 				CODE_SIGN_ENTITLEMENTS = Matchant/Matchant.entitlements;
+				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 5M923B3XFL;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -189,9 +189,9 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-                ATTRACE_MERCHANT_KEY = oodsgfbth37dga;
-				CODE_SIGN_STYLE = Automatic;
+				ATTRACE_MERCHANT_KEY = oodsgfbth37dga;
 				CODE_SIGN_ENTITLEMENTS = Matchant/Matchant.entitlements;
+				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 5M923B3XFL;
 				GENERATE_INFOPLIST_FILE = YES;

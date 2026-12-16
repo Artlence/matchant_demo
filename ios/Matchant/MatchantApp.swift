@@ -8,11 +8,14 @@ struct MatchantApp: App {
     private let isAttraceConfigured: Bool
 
     init() {
-        let merchantKey = (Bundle.main.object(forInfoDictionaryKey: "AttraceMerchantKey") as? String)?
-            .trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        let merchantKey = (Bundle.main.object(forInfoDictionaryKey: "AttraceMerchantKey") as? String)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         isAttraceConfigured = !merchantKey.isEmpty
         if isAttraceConfigured {
-            AttraceSDK.initialize(merchantKey: merchantKey)
+            AttraceSDK.shared.initialize(merchantKey: merchantKey) { link in
+                link.host?.caseInsensitiveCompare("matchant-demo.pages.dev") == .orderedSame
+                    && link.path.hasPrefix("/open/")
+                    && !link.path.hasPrefix("/open/private/")
+            }
         }
     }
 

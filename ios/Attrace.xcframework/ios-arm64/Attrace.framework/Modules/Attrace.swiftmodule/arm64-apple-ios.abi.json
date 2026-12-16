@@ -139,6 +139,84 @@
           {
             "kind": "Function",
             "name": "initialize",
+            "printedName": "initialize(merchantKey:enableClipboard:baseURL:acceptsUniversalLink:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Foundation.URLComponents) -> Swift.Bool)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Foundation.URLComponents) -> Swift.Bool",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URLComponents",
+                        "printedName": "Foundation.URLComponents",
+                        "usr": "s:10Foundation13URLComponentsV"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Attrace0A3SDKC10initialize11merchantKey15enableClipboard7baseURL20acceptsUniversalLinkySS_Sb10Foundation0I0VSgSbAI13URLComponentsVcSgtF",
+            "mangledName": "$s7Attrace0A3SDKC10initialize11merchantKey15enableClipboard7baseURL20acceptsUniversalLinkySS_Sb10Foundation0I0VSgSbAI13URLComponentsVcSgtF",
+            "moduleName": "Attrace",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
             "printedName": "initialize(merchantKey:deepLinkScheme:deepLinkHost:enableClipboard:baseURL:)",
             "children": [
               {
@@ -2074,63 +2152,70 @@
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "StringLiteral",
-      "offset": 990,
+      "offset": 1055,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 1027,
+      "offset": 1092,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "StringLiteral",
-      "offset": 1157,
-      "length": 40,
-      "value": "\"https:\/\/attrace-cb.dev.interparsa.link\""
+      "offset": 1222,
+      "length": 36,
+      "value": "\"https:\/\/attrace-cb.dev.babylon.lol\""
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 1294,
+      "offset": 1355,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 1335,
+      "offset": 1396,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 1778,
+      "offset": 1839,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 2997,
+      "offset": 2273,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 3318,
+      "offset": 3607,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
       "kind": "BooleanLiteral",
-      "offset": 3823,
+      "offset": 3928,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/TRANSCEND\/mmp_attribution_matching\/attrace_ios_sdk\/Attrace\/Attrace\/Attrace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4433,
       "length": 5,
       "value": "false"
     },

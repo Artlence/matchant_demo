@@ -13,6 +13,7 @@ import _SwiftConcurrencyShims
 @_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class AttraceSDK {
   @_Concurrency.MainActor public static let shared: Attrace.AttraceSDK
   @_Concurrency.MainActor final public func initialize(merchantKey: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
+  @_Concurrency.MainActor final public func initialize(merchantKey: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil, acceptsUniversalLink: ((Foundation.URLComponents) -> Swift.Bool)?)
   @available(*, deprecated, message: "Deep link scheme/host are fixed to attrace://open. Use initialize(merchantKey:enableClipboard:baseURL:).")
   @_Concurrency.MainActor final public func initialize(merchantKey: Swift.String, deepLinkScheme: Swift.String, deepLinkHost: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
   @_Concurrency.MainActor public static func initialize(merchantKey: Swift.String, enableClipboard: Swift.Bool = false, baseURL: Foundation.URL? = nil)
